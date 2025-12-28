@@ -1,0 +1,157 @@
+@use 'variables' as *;
+@use 'layout' as *;
+
+.hero {
+  display: flex;
+  position: relative;
+  background: $color-blue;
+  color: $color-white;
+  height: 56.25rem;
+  padding: 5rem 0 6.25rem;
+  overflow: hidden;
+}
+
+.hero__inner {
+  @include container;
+}
+
+.hero > .container {
+  flex: 1;
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero__main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.hero__top {
+  max-width: 38.125rem;
+}
+
+.hero__icon {
+  margin-bottom: 3.75rem;
+}
+
+.hero__title {
+  margin-bottom: 1.875rem;
+}
+
+.hero__tags {
+  display: flex;
+  gap: 0.625rem;
+  flex-wrap: wrap;
+}
+
+.hero__tag {
+  padding: 0.625rem 1.875rem;
+  border: 1px solid $color-white;
+  border-radius: 999px;
+  font-size: 1.125rem;
+  line-height: 1;
+  white-space: nowrap;
+
+  &:hover {
+    background-color: $color-white;
+    color: $color-black;
+  }
+}
+
+.hero__image {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+
+  img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
+}
+
+@media (max-width: 1556px) {
+  .hero__image {
+    height: auto;
+    width: 60vw;
+    bottom: 0;
+    top: auto;
+  }
+
+  .hero__image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 1000px) {
+  .hero__main {
+    justify-content: flex-start;
+  }
+
+  .hero__tags {
+    margin-top: 1.25rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    display: block;
+    height: 48rem;
+  }
+
+  .hero > .container {
+    height: auto;
+  }
+
+  .hero__image {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-top: auto;
+    display: block;
+  }
+
+  .hero__image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .hero__main {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 409px) {
+  .hero__icon {
+    margin-bottom: 1.25rem;
+    max-width: 2.5rem;
+  }
+
+  .hero {
+    padding-top: 2.5rem;
+    height: 50rem;
+  }
+
+  .hero__title {
+    margin-bottom: 1.25rem;
+  }
+
+  .hero__image {
+    width: 30rem;
+  }
+
+  .hero__image img {
+    width: 30rem;
+  }
+}

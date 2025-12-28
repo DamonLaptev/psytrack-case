@@ -1,0 +1,37 @@
+@use 'variables' as *;
+@use 'layout' as *;
+
+.device_flex {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.device__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.device__image {
+  max-width: 53.25rem;
+  margin-left: var(--space-lg);
+}
+
+@media (max-width: 1400px) {
+  .device__image {
+    max-width: 35rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .device_flex {
+    flex-direction: column;
+  }
+
+  .device__image {
+    width: 100%;
+    margin-left: 0;
+    margin-top: var(--space-lg);
+  }
+}

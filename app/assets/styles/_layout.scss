@@ -1,0 +1,44 @@
+@use 'variables' as *;
+
+/* Breakpoints */
+$desktop: 1200px;
+$tablet: 992px;
+$mobile: 768px;
+
+/* Container */
+@mixin container {
+  width: 100%;
+  max-width: 97.5rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.container {
+  @include container;
+}
+
+/* Section spacing */
+.section {
+  padding-top: var(--space-xl);
+}
+
+.mb-30 {
+  margin-bottom: var(--space-md);
+}
+
+.mt-60 {
+  margin-top: var(--space-lg);
+}
+
+.pb-xl {
+  padding-bottom: var(--space-xl);
+}
+
+.bg-lb {
+  background-color: $color-light-blue;
+}
+
+.ptb-xl {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}

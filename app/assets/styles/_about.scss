@@ -1,0 +1,22 @@
+@use 'variables' as *;
+@use 'layout' as *;
+
+.content-flex {
+  display: flex;
+}
+
+.content-head {
+  flex-basis: 33rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 991px) {
+  .content-flex {
+    flex-direction: column;
+  }
+
+  .content-head {
+    flex-basis: auto;
+    margin-bottom: var(--space-md);
+  }
+}

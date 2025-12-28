@@ -1,0 +1,23 @@
+@use 'variables' as *;
+@use 'layout' as *;
+
+.galery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 2.5rem;
+  row-gap: 3.75rem;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .galery {
+    grid-template-columns: 1fr;
+    row-gap: 2.5rem;
+    column-gap: 0;
+  }
+}
